@@ -1,0 +1,352 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: rgb(11, 15, 25);
+}
+
+table {
+    width: 100%;
+    border: 1px solid rgb(7, 12, 22);
+    border-collapse: collapse;
+    margin-top: 20px;
+    color: rgb(211, 235, 238);
+    overflow: hidden;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    text-align: left;
+}
+
+thead {
+    background-color: rgb(7, 12, 22);
+}
+
+td {
+    border-bottom: 1px solid rgba(124, 122, 122, 0.419);
+    background-color: rgb(17, 24, 39);
+    padding: 10px;
+    padding-left: 5%;
+}
+
+th {
+    padding: 20px;
+    padding-left: 5%;
+}
+
+tbody tr:hover td {
+    background-color: rgb(29, 36, 53);
+    cursor: pointer;
+}
+
+.active {
+    width: 80px;
+    height: 30px;
+    background-color: rgb(31, 41, 55);
+    color: rgb(34, 197, 94);
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 42px;
+}
+
+.inactive {
+    width: 80px;
+    height: 30px;
+    background-color: rgb(31, 41, 55);
+    color: red;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 42px;
+}
+
+.drawer.open {
+    transform: translateX(0%);
+}
+
+.drawer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.drawer-header button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    margin: 15px 0;
+    overflow: hidden;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.btnDel {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.btnEdit {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.info p {
+    margin: 8px 0;
+}
+
+.drawer {
+    position: fixed;
+    top: 0;
+    left: 70%;
+    width: 400px;
+    height: 100%;
+    background-color: rgb(17, 24, 39);
+    color: white;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border: none;
+}
+
+.drawer::backdrop {
+    background-color: rgba(0, 0, 0, 0.348);
+}
+
+
+.inForSearch,
+.selectStatus {
+    background-color: #1e1e2f;
+    color: #d1d5db;
+    border: 1px solid #2c2c3a;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.3s, box-shadow 0.3s;
+    margin: 20px
+}
+
+.inForSearch::placeholder {
+    color: #9ca3af;
+}
+
+.inForSearch:focus,
+.selectStatus:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 5px #4f46e580;
+}
+
+.inForSearch {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL_gvHlSmRrVkE-rXwQ4FqLIFnTAyvproQ1Q&s");
+    background-size: 16px;
+    background-repeat: no-repeat;
+    background-position: 10px center;
+    padding-left: 35px;
+}
+
+.selectStatus {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg fill='gray' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 16px;
+}
+
+.divForInpAndAddButton {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.btnAdd {
+    width: 100px;
+    height: 40px;
+    background-color: rgb(0, 179, 255);
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    margin: 40px;
+}
+
+.dialogForAdd {
+    border: none;
+    border-radius: 12px;
+    padding: 25px 30px;
+    width: 400px;
+    max-width: 90%;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.formAdd h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #333;
+}
+
+.formAdd input,
+.formAdd select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.formAdd select {
+    background-color: #fff;
+}
+
+.formAdd button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.formAdd button[type="submit"] {
+    background-color: #22c55e;
+    color: white;
+}
+
+.formAdd button[type="submit"]:hover {
+    background-color: #0e652e;
+}
+
+.formAdd .CancelbtnAdd {
+    background-color: gray;
+    color: white;
+}
+
+.formAdd .CancelbtnAdd:hover {
+    background-color: rgb(63, 60, 60);
+}
+
+.formAdd div {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.dialogForEdit {
+    border: none;
+    border-radius: 12px;
+    padding: 20px 30px;
+    max-width: 400px;
+    width: 90%;
+    background: #fdfdfd;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    font-family: sans-serif;
+}
+
+
+.dialogForEdit h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.formEdit {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.formEdit input,
+.formEdit select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.formEdit input:focus,
+.formEdit select:focus {
+    outline: none;
+    border-color: #7b3fe4;
+    box-shadow: 0 0 5px #7b3fe450;
+}
+
+.formEdit button[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formEdit button[type="submit"]:hover {
+    background-color: #2d7430;
+}
+
+.CancelbtnEdit {
+    background-color: gray;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.CancelbtnEdit:hover {
+    background-color: rgb(53, 50, 50);
+}
+
+@media (max-width: 520px) {
+    .divForInpAndAddButton {
+        flex-direction: column;
+        position: fixed;
+        margin-top: -150px;
+    }
+
+    .btnAdd {
+        position: relative;
+        left: 50px;
+        top: -100px;
+        width: 100%;
+    }
+
+    .selectStatus {
+        width: 40%;
+    }
+
+    .inForSearch {
+        width: 90%;
+    }
+
+    table {
+        width: 1000px;
+        margin-top: 200px;
+        overflow: scroll;
+    }
+    .drawer {
+        left: 0;
+    }
+}

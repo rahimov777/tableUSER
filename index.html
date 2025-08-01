@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="wclassth=device-wclassth, initial-scale=1.0"
+    />
+    <title>Document</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/fontawesome-free-6.7.2-web/css/all.css" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="divForInpAndAddButton">
+      <div class="">
+        <input
+          type="search"
+          name=""
+          class="inForSearch"
+          placeholder="Search student"
+        />
+
+        <select name="" id="" class="selectStatus">
+          <option value="">All</option>
+          <option value="active">Active</option>
+          <option value="inactive">Inactive</option>
+        </select>
+      </div>
+      <div class="">
+        <button class="btnAdd">+ ADD NEW</button>
+      </div>
+    </div>
+
+    <dialog class="dialogForAdd">
+      <h2>Add User</h2>
+      <form method="dialog" class="formAdd">
+        <input type="text" name="name" placeholder="Name" required />
+        <input type="text" name="phone" placeholder="Phone" required />
+        <input type="number" name="age" placeholder="Age" required />
+        
+        <select name="account" id="">
+          <option value="YES">YES</option>
+          <option value="NO">NO</option>
+        </select>
+
+        <select name="status" required>
+          <option value="active">Active</option>
+          <option value="inactive">Inactive</option>
+        </select>
+
+        <div style="margin-top: 10px; display: flex; gap: 10px">
+          <button type="submit">Add</button>
+          <button type="button" class="CancelbtnAdd">Cancel</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog class="dialogForEdit">
+      <h2>Edit user</h2>
+      <form class="formEdit">
+        <input type="text" name="name" placeholder="Name" required />
+        <input type="text" name="phone" placeholder="Phone" required />
+        <input type="number" name="age" placeholder="Age" required />
+
+        <select name="account" required>
+          <option value="YES">YES</option>
+          <option value="NO">NO</option>
+        </select>
+
+        <select name="status" required>
+          <option value="active">Active</option>
+          <option value="inactive">Inactive</option>
+        </select>
+        <button type="submit">Save</button>
+        <button type="button" class="CancelbtnEdit">Cancel</button>
+      </form>
+    </dialog>
+
+    <table>
+      <thead>
+        <tr>
+          <th>FULL NAME</th>
+          <th>AGE</th>
+          <th>PHONE</th>
+          <th>ACCOUNT</th>
+          <th>STATUS</th>
+        </tr>
+      </thead>
+      <tbody class="tbody"></tbody>
+    </table>
+
+    <dialog class="drawer studentDrawer">
+      <div class="drawer-header">
+        <h2>Student Info</h2>
+        <button class="closeDrawer">✖</button>
+      </div>
+      <div class="avatar">
+        <img
+          class="avatarImg"
+          src="https://cdn-icons-png.flaticon.com/512/149/149071.png"
+          alt="avatar"
+        />
+      </div>
+      <h3 class="studentName"></h3>
+      <p class="studentStatus"></p>
+      <div class="info">
+        <p><b>Registered:</b> <span class="registered"></span></p>
+        <p><b>Birth date:</b> <span class="birthDate"></span></p>
+        <p><b>Gender:</b> <span class="gender"></span></p>
+        <p><b>Address:</b> <span class="address"></span></p>
+        <h4>Student Info</h4>
+        <p><b>Student:</b> <span class="studentPhone"></span></p>
+        <p><b>Padarash:</b> <span class="parentPhone"></span></p>
+      </div>
+      <button class="btnDel">
+        <i class="fa-solid fa-trash" style="color: red; font-size: 20px"></i>
+      </button>
+      <button class="btnEdit">
+        <i
+          class="fa-solid fa-pen"
+          style="color: rgb(0, 153, 255); font-size: 20px"
+        ></i>
+      </button>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
